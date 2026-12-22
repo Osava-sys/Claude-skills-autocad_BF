@@ -1,0 +1,30 @@
+{
+  "titre": "INSTALLATION ÉLECTRIQUE · VILLA F4, 3 CLIMATISEURS",
+  "cos_phi": 0.9,
+  "coef_simultaneite": 0.7,
+  "temperature_ambiante": 40,
+  "longueur_alimentation": 15,
+  "groupe_electrogene": true,
+  "circuits": [
+    {"id": "C1",  "designation": "Éclairage séjour, cuisine, terrasse", "puissance": 320,  "type": "eclairage",  "longueur": 18, "secouru": true},
+    {"id": "C2",  "designation": "Éclairage chambres et douches",       "puissance": 320,  "type": "eclairage",  "longueur": 22, "secouru": true},
+    {"id": "C3",  "designation": "Éclairage extérieur",                 "puissance": 240,  "type": "eclairage",  "longueur": 35, "secouru": true},
+    {"id": "C4",  "designation": "Prises séjour (8)",                   "puissance": 1600, "type": "prises",     "longueur": 15, "secouru": true},
+    {"id": "C5",  "designation": "Prises chambres 1 et 2 (6)",          "puissance": 1200, "type": "prises",     "longueur": 24, "secouru": true},
+    {"id": "C6",  "designation": "Prises chambre 3 et couloir (4)",     "puissance": 800,  "type": "prises",     "longueur": 24},
+    {"id": "C7",  "designation": "Prises cuisine (6)",                  "puissance": 2400, "type": "prises",     "longueur": 12},
+    {"id": "C8",  "designation": "Réfrigérateur et congélateur",        "puissance": 500,  "type": "specialise", "longueur": 12, "secouru": true},
+    {"id": "C9",  "designation": "Lave-linge",                          "puissance": 2200, "type": "specialise", "longueur": 14},
+    {"id": "C10", "designation": "Climatiseur séjour 18 000 BTU",       "puissance": 1800, "type": "specialise", "longueur": 16},
+    {"id": "C11", "designation": "Climatiseur chambre 1 12 000 BTU",    "puissance": 1200, "type": "specialise", "longueur": 20, "secouru": true},
+    {"id": "C12", "designation": "Climatiseur chambre 2 12 000 BTU",    "puissance": 1200, "type": "specialise", "longueur": 24}
+  ],
+  "cartouche": {
+    "projet": "VILLA F4",
+    "localisation": "OUAGADOUGOU",
+    "proprietaire": "EXEMPLE FICTIF",
+    "concu_par": "ING. ÉLECTRICIEN",
+    "date": "DÉC. 2026",
+    "ref": "IE-01"
+  }
+}

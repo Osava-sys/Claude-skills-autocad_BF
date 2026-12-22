@@ -1,0 +1,23 @@
+{
+  "titre": "PLAN DE BORNAGE · PARCELLE 14, LOT 03, SECTION KR",
+  "systeme": "UTM30N",
+  "convertir_vers": "BFTM",
+  "angles": "gr",
+  "bornes": [
+    {"id": "B1", "x": 661120.512, "y": 1368340.247},
+    {"id": "B2", "x": 661152.318, "y": 1368347.905},
+    {"id": "B3", "x": 661160.774, "y": 1368318.630},
+    {"id": "B4", "x": 661149.201, "y": 1368296.112},
+    {"id": "B5", "x": 661118.093, "y": 1368301.884}
+  ],
+  "riverains": ["Parcelle 13", "Rue 15.23", "Parcelle 15", "Espace vert communal", "Rue 15.30"],
+  "cartouche": {
+    "projet": "LEVÉ TOPOGRAPHIQUE ET BORNAGE",
+    "plan": "PLAN DE BORNAGE",
+    "localisation": "PARCELLE 14, LOT 03, SECTION KR, OUAGADOUGOU",
+    "proprietaire": "EXEMPLE FICTIF",
+    "leve_par": "GÉOMÈTRE-EXPERT",
+    "date": "DÉC. 2026",
+    "ref": "T-01"
+  }
+}

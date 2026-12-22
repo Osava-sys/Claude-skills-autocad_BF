@@ -1,0 +1,12 @@
+{
+  "name": "osava-autocad",
+  "owner": {"name": "Osava-sys"},
+  "metadata": {"description": "Skills de DAO adaptés au Burkina Faso et à l'Afrique de l'Ouest."},
+  "plugins": [
+    {
+      "name": "autocad-bf",
+      "source": "./",
+      "description": "Bornage, plan architectural, profil en long, bride et schéma unifilaire, en DXF et PDF à l'échelle."
+    }
+  ]
+}

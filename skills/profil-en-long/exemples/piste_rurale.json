@@ -1,0 +1,32 @@
+{
+  "titre": "PROFIL EN LONG · PISTE RURALE PK 0+000 – PK 0+400",
+  "intervalle_tableau": 20,
+  "terrain": [
+    [0, 300.40], [20, 301.10], [40, 302.35], [60, 304.00], [80, 305.20], [100, 305.80], [120, 305.10],
+    [140, 303.60], [160, 301.90], [180, 300.70], [200, 300.20], [220, 300.60], [240, 301.80], [260, 303.10],
+    [280, 304.70], [300, 306.20], [320, 307.10], [340, 307.40], [360, 307.00], [380, 306.30], [400, 305.90]
+  ],
+  "ligne_rouge": [
+    [0, 300.60],
+    [100, 303.80, 1300],
+    [220, 302.00, 2000],
+    [400, 306.20]
+  ],
+  "vitesse_reference": 40,
+  "epaisseur_chaussee": 0.30,
+  "profil_type": {
+    "largeur_plateforme": 7.0,
+    "talus_deblai": 1.0,
+    "talus_remblai": 1.5
+  },
+  "altimetrie": "NGB (Nivellement Général du Burkina)",
+  "cartouche": {
+    "projet": "AMÉNAGEMENT DE PISTE RURALE · TRONÇON 1",
+    "plan": "PROFIL EN LONG PK 0+000 – 0+400",
+    "localisation": "COMMUNE DE KOUBRI, PROVINCE DU KADIOGO",
+    "maitre_ouvrage": "COMMUNE DE KOUBRI",
+    "concu_par": "ING. GÉNIE CIVIL",
+    "date": "DÉC. 2026",
+    "ref": "PL-01"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "DN": 200,
+  "PN": 10,
+  "type": "11",
+  "matiere": "ACIER P265GH (EN 10028-2)",
+  "cartouche": {
+    "projet": "CONDUITE D'ADDUCTION D'EAU (EXEMPLE)",
+    "localisation": "BOBO-DIOULASSO",
+    "dessine_par": "ING. MÉCANICIEN",
+    "date": "DÉC. 2026",
+    "ref": "M-02"
+  }
+}

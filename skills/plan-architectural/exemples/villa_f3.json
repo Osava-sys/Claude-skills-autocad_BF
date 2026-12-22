@@ -1,0 +1,60 @@
+{
+  "titre": "VUE EN PLAN · VILLA F3 (7 x 9 m) SUR PARCELLE 15 x 20 m",
+  "mur_exterieur": 0.20,
+  "mur_interieur": 0.15,
+  "parcelle": {"x": -4, "y": -7, "largeur": 15, "longueur": 20},
+  "voie": "RUE 15.23",
+  "nord": 0,
+  "hauteur_murs": 3.0,
+  "coupes": [{"nom": "A", "p1": [-1.0, 1.2], "p2": [8.0, 1.2], "sens": "+"}],
+  "pieces": [
+    {"nom": "Séjour",     "x": 0,   "y": 0,   "largeur": 4.5, "longueur": 5.5, "decalage_x": 0.5, "decalage_y": 0.9},
+    {"nom": "Cuisine",    "x": 4.5, "y": 0,   "largeur": 2.5, "longueur": 3.0, "decalage_x": -0.3, "decalage_y": 0.55},
+    {"nom": "Douche-WC",  "x": 4.5, "y": 3.0, "largeur": 2.5, "longueur": 2.5, "decalage_x": 0.2, "decalage_y": -0.2},
+    {"nom": "Chambre 1",  "x": 0,   "y": 5.5, "largeur": 3.5, "longueur": 3.5, "decalage_y": -1.0},
+    {"nom": "Chambre 2",  "x": 3.5, "y": 5.5, "largeur": 3.5, "longueur": 3.5, "decalage_y": -1.0},
+    {"nom": "Terrasse",   "x": 0,   "y": -2.5, "largeur": 4.5, "longueur": 2.5, "exterieur": true, "sol": "carrelage", "niveau": 0.10}
+  ],
+  "portes": [
+    {"x": 1.45, "y": 0,   "mur": "h", "largeur": 0.9, "ouvre": "+", "charniere": "debut", "hauteur": 2.20, "description": "Porte métallique pleine"},
+    {"x": 4.5,  "y": 1.5, "mur": "v", "largeur": 1.0, "type": "baie"},
+    {"x": 4.5,  "y": 4.6, "mur": "v", "largeur": 0.7, "ouvre": "+", "charniere": "fin"},
+    {"x": 3.0,  "y": 5.5, "mur": "h", "largeur": 0.8, "ouvre": "+", "charniere": "fin"},
+    {"x": 4.0,  "y": 5.5, "mur": "h", "largeur": 0.8, "ouvre": "+", "charniere": "debut"}
+  ],
+  "fenetres": [
+    {"x": 3.2,  "y": 0,   "mur": "h", "largeur": 1.5},
+    {"x": 5.9,  "y": 0,   "mur": "h", "largeur": 1.2},
+    {"x": 7.0,  "y": 3.7, "mur": "v", "largeur": 0.6, "hauteur": 0.6, "allege": 1.60, "description": "Naco vitrée (claustra)"},
+    {"x": 1.75, "y": 9.0, "mur": "h", "largeur": 1.5},
+    {"x": 5.25, "y": 9.0, "mur": "h", "largeur": 1.5},
+    {"x": 0,    "y": 1.7, "mur": "v", "largeur": 1.2}
+  ],
+  "mobilier": [
+    {"type": "canape",        "x": 0.18, "y": 4.9, "rot": 270},
+    {"type": "table_4",       "x": 2.6,  "y": 1.6},
+    {"type": "kitchenette",   "x": 5.0,  "y": 0.18},
+    {"type": "refrigerateur", "x": 6.12, "y": 2.15},
+    {"type": "lavabo",        "x": 5.2,  "y": 3.1},
+    {"type": "wc",            "x": 6.4,  "y": 3.1},
+    {"type": "douche",        "x": 5.98, "y": 4.5},
+    {"type": "lit",           "x": 0.8,  "y": 6.98},
+    {"type": "lit",           "x": 4.9,  "y": 6.98},
+    {"type": "arbre",         "x": 9.0,  "y": -4.0},
+    {"type": "arbre",         "x": -2.0, "y": 10.5},
+    {"type": "ventilateur",   "x": 1.3,  "y": 2.0},
+    {"type": "clim_split",    "x": 0.12, "y": 6.9, "rot": 270},
+    {"type": "fosse_septique", "x": 8.2, "y": 3.2},
+    {"type": "puisard",       "x": 9.4,  "y": 6.4},
+    {"type": "portail",       "x": 4.6,  "y": -7.0}
+  ],
+  "cartouche": {
+    "projet": "VILLA F3",
+    "localisation": "PARCELLE 14, LOT 03, SECTION KR, OUAGADOUGOU",
+    "proprietaire": "EXEMPLE FICTIF",
+    "plan": "VUE EN PLAN – REZ-DE-CHAUSSÉE",
+    "concu_par": "ARCHITECTE",
+    "date": "DÉC. 2026",
+    "ref": "A-01"
+  }
+}

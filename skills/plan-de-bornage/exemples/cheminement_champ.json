@@ -1,0 +1,25 @@
+{
+  "titre": "PLAN DE BORNAGE · CHAMP LEVÉ PAR CHEMINEMENT",
+  "systeme": "BFTM",
+  "angles": "gr",
+  "cheminement": {
+    "depart": {"id": "P1", "x": 602480.00, "y": 1341250.00},
+    "cotes": [
+      {"vers": "P2", "gisement": 92.4008, "distance": 184.73},
+      {"vers": "P3", "gisement": 176.6288, "distance": 96.95},
+      {"vers": "P4", "gisement": 252.4639, "distance": 78.62},
+      {"vers": "P5", "gisement": 204.0417, "distance": 70.95},
+      {"vers": "P6", "gisement": 296.9239, "distance": 126.34},
+      {"vers": "P1", "gisement": 390.5285, "distance": 201.03}
+    ],
+    "tolerance": 2000
+  },
+  "cartouche": {
+    "projet": "DÉLIMITATION D'UNE EXPLOITATION AGRICOLE",
+    "localisation": "COMMUNE DE KOUBRI",
+    "proprietaire": "EXEMPLE FICTIF",
+    "leve_par": "GÉOMÈTRE",
+    "date": "DÉC. 2026",
+    "ref": "T-02"
+  }
+}

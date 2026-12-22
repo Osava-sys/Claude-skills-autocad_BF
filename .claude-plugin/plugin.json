@@ -1,0 +1,10 @@
+{
+  "name": "autocad-bf",
+  "version": "1.0.0",
+  "description": "Cinq skills de DAO pour le Burkina Faso et l'Afrique de l'Ouest : bornage, plan architectural, profil en long, bride et schéma unifilaire, en DXF et PDF à l'échelle.",
+  "author": {"name": "Osava-sys"},
+  "homepage": "https://github.com/Osava-sys/Claude-skills-autocad_BF",
+  "repository": "https://github.com/Osava-sys/Claude-skills-autocad_BF",
+  "license": "MIT",
+  "keywords": ["autocad", "dxf", "burkina-faso", "topographie", "architecture", "vrd", "tuyauterie", "electricite"]
+}

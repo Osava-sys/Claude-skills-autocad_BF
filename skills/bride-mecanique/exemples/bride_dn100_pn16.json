@@ -1,0 +1,13 @@
+{
+  "DN": 100,
+  "PN": 16,
+  "type": "12",
+  "matiere": "ACIER P250GH (EN 10222-2)",
+  "cartouche": {
+    "projet": "STATION DE POMPAGE (EXEMPLE)",
+    "localisation": "OUAGADOUGOU",
+    "dessine_par": "ING. MÉCANICIEN",
+    "date": "DÉC. 2026",
+    "ref": "M-01"
+  }
+}
